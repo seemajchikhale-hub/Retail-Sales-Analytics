@@ -1,0 +1,125 @@
+# Power BI Artifacts
+
+This folder contains Power BI reports, semantic models, and supporting analytics assets for the Retail Sales Analytics project.
+
+## Purpose
+
+The Power BI artifacts provide business stakeholders with visibility into:
+
+- Revenue Performance
+- Customer Retention
+- Inventory Turnover
+- Profitability
+
+---
+
+# Folder Structure
+
+```text
+PowerBI
+│
+├── Retail_Sales_Analytics.pbix
+├── Revenue_Dashboard.pbix
+├── Customer_Retention.pbix
+├── Inventory_Analytics.pbix
+└── README.md
+```
+
+---
+
+# Current Reports
+
+| Report | Purpose | Status |
+|----------|----------|----------|
+| Retail Sales Analytics | Executive Dashboard | In Development |
+| Revenue Dashboard | Revenue Analysis | Planned |
+| Customer Retention | Customer Insights | Planned |
+| Inventory Analytics | Inventory Performance | Planned |
+
+---
+
+# Upload Instructions
+
+1. Open the repository.
+2. Navigate to the **PowerBI** folder.
+3. Select **Add file** → **Upload files**.
+4. Drag and drop the `.pbix` file.
+5. Add a commit message:
+
+```text
+Upload Retail Sales Analytics Dashboard
+```
+
+6. Select **Commit changes**.
+
+---
+
+# Required Documentation
+
+For each Power BI report, provide:
+
+## Report Name
+
+```text
+Retail Sales Analytics
+```
+
+## Version
+
+```text
+v1.0
+```
+
+## Owner
+
+```text
+Data Analytics Team
+```
+
+## Data Sources
+
+- Sales Transactions
+- Customer Data
+- Inventory Data
+
+## KPIs Included
+
+- Revenue
+- Gross Margin %
+- Average Order Value
+- Customer Retention Rate
+- Inventory Turnover
+
+---
+
+# Deployment Lifecycle
+
+```text
+Development
+    ↓
+Validation
+    ↓
+UAT
+    ↓
+Production
+```
+
+---
+
+# Related Documentation
+
+- KPI_Definitions.md
+- DAX_Catalog.md
+- Data_Dictionary.md
+- UAT_Results.md
+- Release_Notes.md
+
+---
+
+# Release Notes
+
+Record significant dashboard updates here.
+
+| Version | Date | Description |
+|----------|----------|----------|
+| 1.0 | TBD | Initial Dashboard Release |
